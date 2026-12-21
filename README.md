@@ -1,5 +1,7 @@
 # Pantum for Mac — приложение для принтеров Pantum на macOS
 
+**Русский** | [English](README.en.md)
+
 **Pantum for Mac** — неофициальная бета для управления принтером Pantum M6502W / M6500W на Mac: печать PDF и изображений, веб-настройки, сведения о тонере и поиск сканера.
 
 [Скачать приложение для Mac](https://github.com/musaevRr/pantum-studio/releases) · [Как подключить принтер](#подключение-принтера)
